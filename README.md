@@ -68,7 +68,7 @@ Dokumentasi API tersedia dalam bentuk **Postman Collection** (`Notes API.postman
 
 Cara pakai:
 
-1. Buka Postman → Import → pilih file `notes-api.postman_collection.json`.
+1. Buka Postman → Import → pilih file `Notes API.postman_collection.json`.
 2. Jalankan request **Register** untuk membuat user baru.
 3. Jalankan request **Login** → dapatkan `token`.
 
